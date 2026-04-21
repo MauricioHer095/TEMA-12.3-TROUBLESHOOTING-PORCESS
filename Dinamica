@@ -1,0 +1,53 @@
+Para adaptar el contenido del archivo **DINAMICAS.pdf** a un formato compatible con **Git** (específicamente un archivo `README.md` de Markdown), he estructurado la información de manera que sea clara y profesional para un repositorio.
+
+-----
+
+# Resolución de Problemas en Redes Dinámicas
+
+## 📋 Descripción del Proyecto
+
+Esta actividad consiste en la identificación y resolución de fallas configuradas intencionalmente en una topología de red activa. [cite_start]El objetivo es aplicar una metodología de diagnóstico sistemática y documentar el proceso siguiendo los estándares del tema **12.2**[cite: 3].
+
+## 🏗️ Topología de Red
+
+[cite_start]La red integra diversos protocolos y configuraciones, incluyendo enlaces redundantes y segmentación por VLANs[cite: 1].
+
+> [cite_start]*Nota: Asegúrate de exportar la imagen del PDF y guardarla en una carpeta `/img` dentro de tu repositorio para que se visualice correctamente.* [cite: 1]
+
+-----
+
+## 🛠️ Metodología de Resolución
+
+[cite_start]El proceso de solución de problemas debe seguir estos pasos obligatorios[cite: 2, 3]:
+
+1.  **Identificación del problema:** Reporte de fallas detectadas en la comunicación o configuración.
+2.  **Diagnóstico:** Ejecución de comandos de verificación y análisis de la topología.
+3.  **Implementación de la solución:** Aplicación de correcciones en los equipos correspondientes.
+4.  **Documentación:** Registro detallado de cada paso realizado conforme a los lineamientos establecidos.
+
+-----
+
+## 🎮 Evaluación (Quiplash)
+
+[cite_start]Al finalizar la actividad técnica, se llevará a cabo una sesión de preguntas y respuestas a través de la aplicación **Quiplash**[cite: 4, 5].
+
+  * [cite_start]**Objetivo:** Comparar las diferentes estrategias y soluciones aplicadas por cada equipo[cite: 5].
+  * [cite_start]**Dinámica:** Se evaluará la comprensión de los problemas resueltos y la eficiencia del diagnóstico[cite: 5].
+
+-----
+
+## 📄 Requisitos de Entrega
+
+  * Archivo de Cisco Packet Tracer (.pkt) con la red funcional.
+  * Documento de diagnóstico (PDF o Markdown) siguiendo la estructura del punto 12.2.
+  * Participación activa en la sesión de Quiplash.
+
+-----
+
+### Sugerencia para tu repositorio:
+
+Si estás trabajando este proyecto para tu carrera de **Ingeniería en Sistemas Computacionales**, te recomiendo organizar las carpetas de la siguiente forma:
+
+  * `/docs`: Documentación técnica y reportes.
+  * `/src`: Archivos fuente de Packet Tracer.
+  * `/img`: Capturas de pantalla de la topología y pruebas de conectividad.
